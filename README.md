@@ -18,8 +18,8 @@ GET /api/{username}/repositories
 ```json
 [
   {
-    "name": "repositoryName",
-    "owner": "username",
+    "repositoryName": "repositoryName",
+    "ownerLogin": "ownerLogin",
     "branches": [
       {
         "name": "main",
